@@ -9,11 +9,11 @@ Bitte Aufgaben auswählen, euren Namen dahinter schreiben, wenn ihr sie aktuell 
 - [ ] Spiele in der Queue -{}
 - [ ] Header im Content-Bereich (in student und tutor): buttons etc. -{ssnjam}
 - [x] textfeld zum code bearbeiten (in student) - {TheRealRawKVN}
-- [ ] textChat (student) - {TheRealRawKVN}
+- [x] textChat (student) - {TheRealRawKVN}
 - [x] terminal interaktion simulieren (student ) - {TheRealRawKVN}
-- [ ] textfeld zum code bearbeiten (in tutor) - {TheRealRawKVN}
-- [ ] textChat (tutor) - {TheRealRawKVN}
-- [ ] terminal interaktion simulieren (tutor) - {TheRealRawKVN}
+- [x] textfeld zum code bearbeiten (in tutor) - {TheRealRawKVN}
+- [x] textChat (tutor) - {TheRealRawKVN}
+- [x] terminal interaktion simulieren (tutor) - {TheRealRawKVN}
 - [ ] screensharing simulieren (student und tutor)-{}
 
 
