@@ -7,7 +7,7 @@ Bitte Aufgaben auswählen, euren Namen dahinter schreiben, wenn ihr sie aktuell 
 - [ ] Welcome screen für tutor/student -{}
 - [ ] Queue gestalten (Wartebereich): tutor auswählen, Kurzfragen... -{}
 - [ ] Spiele in der Queue -{}
-- [ ] Header im Content-Bereich (in student und tutor): buttons etc. -{ssnjam}
+- [x] Header im Content-Bereich (in student und tutor): buttons etc. -{ssnjam}
 - [x] textfeld zum code bearbeiten (in student) - {TheRealRawKVN}
 - [x] textChat (student) - {TheRealRawKVN}
 - [x] terminal interaktion simulieren (student ) - {TheRealRawKVN}
