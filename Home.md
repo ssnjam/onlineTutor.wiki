@@ -4,10 +4,12 @@ Bitte Aufgaben auswählen, euren Namen dahinter schreiben, wenn ihr sie aktuell 
 
 #### Aufgabenteilung:
 - [x] Grundstruktur des Projektes anlegen -{ssnjam} 
+- [x] Grundstruktur der einzelnen html-pages anlegen -{ssnjam}
 - [ ] Welcome screen für tutor/student -{}
 - [ ] Queue gestalten (Wartebereich): tutor auswählen, Kurzfragen... -{}
 - [ ] Spiele in der Queue -{}
 - [x] Header im Content-Bereich (in student und tutor): buttons etc. -{ssnjam}
+- [x] Kontrollfluss im gesamten Programm gestalten -{ssnjam}
 - [x] textfeld zum code bearbeiten (in student) - {TheRealRawKVN}
 - [x] textChat (student) - {TheRealRawKVN}
 - [x] terminal interaktion simulieren (student ) - {TheRealRawKVN}
