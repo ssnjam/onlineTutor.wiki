@@ -17,5 +17,6 @@ Bitte Aufgaben auswählen, euren Namen dahinter schreiben, wenn ihr sie aktuell 
 - [x] textChat (tutor) - {TheRealRawKVN}
 - [x] terminal interaktion simulieren (tutor) - {TheRealRawKVN}
 - [ ] screensharing simulieren (student und tutor)-{burndownosaurus}
+- [ ] Rating (Student und tutor)
 
 
