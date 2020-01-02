@@ -16,6 +16,6 @@ Bitte Aufgaben auswählen, euren Namen dahinter schreiben, wenn ihr sie aktuell 
 - [x] textfeld zum code bearbeiten (in tutor) - {TheRealRawKVN}
 - [x] textChat (tutor) - {TheRealRawKVN}
 - [x] terminal interaktion simulieren (tutor) - {TheRealRawKVN}
-- [ ] screensharing simulieren (student und tutor)-{}
+- [ ] screensharing simulieren (student und tutor)-{burndownosaurus}
 
 
