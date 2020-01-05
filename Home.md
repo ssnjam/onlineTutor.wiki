@@ -5,8 +5,8 @@ Bitte Aufgaben auswählen, euren Namen dahinter schreiben, wenn ihr sie aktuell 
 #### Aufgabenteilung:
 - [x] Grundstruktur des Projektes anlegen -{ssnjam} 
 - [x] Grundstruktur der einzelnen html-pages anlegen -{ssnjam}
-- [ ] Welcome screen für tutor/student -{KKK}
-- [ ] Queue gestalten (Wartebereich): tutor auswählen, Kurzfragen... -{KKK}
+- [] Welcome screen für tutor/student -{KKK}
+- [x] Queue gestalten (Wartebereich): tutor auswählen, Kurzfragen... -{KKK}
 - [ ] Spiele in der Queue -{nrieke}
 - [x] Header im Content-Bereich (in student und tutor): buttons etc. -{ssnjam}
 - [x] Kontrollfluss im gesamten Programm gestalten -{ssnjam}
