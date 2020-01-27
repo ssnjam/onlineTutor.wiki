@@ -1,22 +1,4 @@
-Welcome to the onlineTutor wiki!
-
-Bitte Aufgaben auswählen, euren Namen dahinter schreiben, wenn ihr sie aktuell bearbeitet und abhaken, wenn ihr fertig seid!
-
-#### Aufgabenteilung:
-- [x] Grundstruktur des Projektes anlegen -{ssnjam} 
-- [x] Grundstruktur der einzelnen html-pages anlegen -{ssnjam}
-- [x] Welcome screen für tutor/student -{KevinsKleinerKuseng}
-- [x] Queue gestalten (Wartebereich): tutor auswählen, Kurzfragen... -{KevinsKleinerKuseng}
-- [x] Spiele in der Queue -{nrieke}
-- [x] Header im Content-Bereich (in student und tutor): buttons etc. -{ssnjam}
-- [x] Kontrollfluss im gesamten Programm gestalten -{ssnjam}
-- [x] textfeld zum code bearbeiten (in student) - {TheRealRawKVN}
-- [x] textChat (student) - {TheRealRawKVN}
-- [x] terminal interaktion simulieren (student ) - {TheRealRawKVN}
-- [x] textfeld zum code bearbeiten (in tutor) - {TheRealRawKVN}
-- [x] textChat (tutor) - {TheRealRawKVN}
-- [x] terminal interaktion simulieren (tutor) - {TheRealRawKVN}
-- [x] screensharing simulieren (student und tutor)-{burndownosaurus}
-- [x] Rating (Student und tutor) {KevinsKleinerKuseng}
-
-
+Welcome to the onlineTutor wiki.
+This is only a software prototype designed for a lecture.
+This prototype should show the key elements that are needed/preferred to get online help during a programming assignment.
+The tutor should not only see and correct the code as the tutant may have issues with other key elements of programming, like the terminal itself. Therefore the software provides the tutant and the tutor several methods to not only find but also solve any error.
